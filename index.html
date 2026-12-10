@@ -106,7 +106,11 @@ footer{margin-top:32px;font-size:13px;color:var(--soft);display:flex;flex-wrap:w
       <h2>Para tu viaje a Tailandia</h2>
       <p class="sub">Lo que conviene resolver antes de salir.</p>
       <figure class="tfig"><img src="tamara-buda.jpg" alt="Tamara frente al gran Buda blanco y dorado de un templo en Tailandia" width="1072" height="1600" loading="lazy"></figure>
-      <ul class="links" id="links"></ul>
+      <ul class="links" id="links">
+        <li><a class="lk" href="https://saily.tpx.gr/g0IrBWQK" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e6edff;color:#2f5fd0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><rect x="10" y="11" width="5" height="6" rx="1"/></svg></div><div><b>eSIM Saily</b><span>Internet desde que aterrizás, sin chip ni roaming.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+        <li><a class="lk" href="https://klook.tpx.gr/3XssKzOq" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#ffeedd;color:#c25e00"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V10l6-5 6 5v10"/><path d="M10 20v-5h4v5"/></svg></div><div><b>Excursiones con Klook</b><span>Islas, templos y tours en Tailandia.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+        <li><a class="lk" href="https://kiwitaxi.tpx.gr/YUPs6ZIo" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e5f4ea;color:#1f7a45"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 16V12l2-5h12l2 5v4z"/><circle cx="8" cy="17" r="1.8"/><circle cx="16" cy="17" r="1.8"/></svg></div><div><b>Traslados Kiwitaxi</b><span>Del aeropuerto al hotel con precio cerrado.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+      </ul>
       <p class="note">Algunos links son de afiliado: si comprás por acá, Tamara recibe una pequeña comisión y a vos no te cuesta nada extra.</p>
     </section>
 
@@ -124,17 +128,6 @@ footer{margin-top:32px;font-size:13px;color:var(--soft);display:flex;flex-wrap:w
 </div>
 <script>
 {
-const icons={
-  esim:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><rect x="10" y="11" width="5" height="6" rx="1"/></svg>',
-  tour:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V10l6-5 6 5v10"/><path d="M10 20v-5h4v5"/></svg>',
-  car:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 16V12l2-5h12l2 5v4z"/><circle cx="8" cy="17" r="1.8"/><circle cx="16" cy="17" r="1.8"/></svg>'
-};
-const links=[
-  {t:'eSIM Saily',d:'Internet desde que aterrizás, sin chip ni roaming.',u:'https://saily.tpx.gr/g0IrBWQK',i:'esim',c:'#e6edff',k:'#2f5fd0'},
-  {t:'Excursiones con Klook',d:'Islas, templos y tours en Tailandia.',u:'https://klook.tpx.gr/3XssKzOq',i:'tour',c:'#ffeedd',k:'#c25e00'},
-  {t:'Traslados Kiwitaxi',d:'Del aeropuerto al hotel con precio cerrado.',u:'https://kiwitaxi.tpx.gr/YUPs6ZIo',i:'car',c:'#e5f4ea',k:'#1f7a45'}
-];
-document.getElementById('links').innerHTML=links.map(l=>`<li><a class="lk" href="${l.u}" target="_blank" rel="noopener sponsored"><div class="ic" style="background:${l.c};color:${l.k}">${icons[l.i]}</div><div><b>${l.t}</b><span>${l.d}</span></div><div class="go" aria-hidden="true">→</div></a></li>`).join('');
 const btn=document.getElementById('copy');
 btn.addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText(document.getElementById('addr').textContent);btn.textContent='¡Copiado!'}
