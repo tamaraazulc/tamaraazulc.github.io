@@ -39,6 +39,16 @@ img{max-width:100%;display:block}
 .post b{display:block;font:400 19px/1.1 "Instrument Serif",Georgia,serif;margin:2px 0}
 .main{padding:0 max(5vw,16px) 48px;max-width:640px;width:100%;margin:0 auto}
 .head{margin-top:28px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;margin:0 -2px 18px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.tab:hover{border-color:var(--azul)}
+.tab:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.tab[aria-selected=true]{background:var(--azul);border-color:var(--azul);color:#fff}
+.panel+.panel{margin-top:32px}
+.js .panel+.panel{margin-top:0}
+.js .panel[hidden]{display:none}
+h3{font:400 26px/1.15 "Instrument Serif",Georgia,serif;margin:0 0 4px}
 .tfig{margin:0 0 18px;width:min(170px,45%);border-radius:16px;overflow:hidden}
 .tfig img{width:100%;height:auto}
 h1{font:400 clamp(42px,8vw,58px)/1 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin:0 0 4px}
@@ -102,19 +112,57 @@ footer{margin-top:32px;font-size:13px;color:var(--soft);display:flex;flex-wrap:w
       <a class="sc" href="https://www.youtube.com/@TamaraAzulC" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10 15V9l5.2 3z"/></svg>YouTube</a>
     </nav>
 
-    <section>
-      <h2>Para tu viaje a Tailandia</h2>
-      <p class="sub">Lo que conviene resolver antes de salir.</p>
-      <figure class="tfig"><img src="tamara-buda.jpg" alt="Tamara frente al gran Buda blanco y dorado de un templo en Tailandia" width="1072" height="1600" loading="lazy"></figure>
-      <ul class="links" id="links">
-        <li><a class="lk" href="https://agoda.tpx.gr/xzV51AY2" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#fde7ef;color:#b3245a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 19V6"/><path d="M3 15h18v4"/><path d="M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11" r="2"/></svg></div><div><b>Hoteles con Agoda</b><span>La más usada en el sudeste asiático, con buenos precios.</span></div><div class="go" aria-hidden="true">→</div></a></li>
-        <li><a class="lk" href="https://hostelworld.tpx.gr/DPbU5Sr3" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#fff3d6;color:#a56500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><path d="M4 21h16"/><path d="M8 21v-4h3v4M13 21v-4h3v4"/><path d="M8 12h8"/></svg></div><div><b>Hostels con Hostelworld</b><span>Para viajar con poco presupuesto y conocer gente.</span></div><div class="go" aria-hidden="true">→</div></a></li>
-        <li><a class="lk" href="https://saily.tpx.gr/g0IrBWQK" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e6edff;color:#2f5fd0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><rect x="10" y="11" width="5" height="6" rx="1"/></svg></div><div><b>eSIM Saily</b><span>Internet desde que aterrizás, sin chip ni roaming.</span></div><div class="go" aria-hidden="true">→</div></a></li>
-        <li><a class="lk" href="https://klook.tpx.gr/3XssKzOq" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#ffeedd;color:#c25e00"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V10l6-5 6 5v10"/><path d="M10 20v-5h4v5"/></svg></div><div><b>Excursiones con Klook</b><span>Islas, templos y tours en Tailandia.</span></div><div class="go" aria-hidden="true">→</div></a></li>
-        <li><a class="lk" href="https://kiwitaxi.tpx.gr/YUPs6ZIo" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e5f4ea;color:#1f7a45"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 16V12l2-5h12l2 5v4z"/><circle cx="8" cy="17" r="1.8"/><circle cx="16" cy="17" r="1.8"/></svg></div><div><b>Traslados Kiwitaxi</b><span>Del aeropuerto al hotel con precio cerrado.</span></div><div class="go" aria-hidden="true">→</div></a></li>
-        <li><a class="lk" href="https://12go.tpx.gr/Rlh1bIHg" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#efe8ff;color:#5b3cc4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/><path d="M8 17l-2 4M16 17l2 4"/></svg></div><div><b>Buses, trenes y ferris con 12Go</b><span>Para moverte entre ciudades e islas de Tailandia.</span></div><div class="go" aria-hidden="true">→</div></a></li>
-        <li><a class="lk" href="https://localrent.tpx.gr/r6a53PFI" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e3f6f6;color:#11787a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="5.5" cy="16.5" r="3"/><circle cx="18.5" cy="16.5" r="3"/><path d="M5.5 16.5l4-6h5l4 6"/><path d="M14.5 10.5l-1.5-4h3"/></svg></div><div><b>Motos y autos con Localrent</b><span>Ideal para recorrer las islas a tu ritmo.</span></div><div class="go" aria-hidden="true">→</div></a></li>
-      </ul>
+    <section class="trips">
+      <h2>Tu próximo viaje</h2>
+      <p class="sub">Elegí el destino y encontrá lo que conviene resolver antes de salir.</p>
+      <nav class="tabs" role="tablist" aria-label="Destinos">
+        <a class="tab" role="tab" href="#asia" id="t-asia" aria-controls="asia">Asia</a>
+        <a class="tab" role="tab" href="#europa" id="t-europa" aria-controls="europa">Europa</a>
+        <a class="tab" role="tab" href="#brasil" id="t-brasil" aria-controls="brasil">Brasil</a>
+        <a class="tab" role="tab" href="#argentina" id="t-argentina" aria-controls="argentina">Argentina</a>
+      </nav>
+      <div class="panel" role="tabpanel" id="asia" aria-labelledby="t-asia">
+        <h3>Tu viaje a Asia</h3>
+        <p class="sub">Tailandia: lo que conviene resolver antes de salir.</p>
+        <figure class="tfig"><img src="tamara-buda.jpg" alt="Tamara frente al gran Buda blanco y dorado de un templo en Tailandia" width="1072" height="1600" loading="lazy"></figure>
+        <ul class="links">
+          <li><a class="lk" href="https://agoda.tpx.gr/xzV51AY2" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#fde7ef;color:#b3245a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 19V6"/><path d="M3 15h18v4"/><path d="M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11" r="2"/></svg></div><div><b>Hoteles con Agoda</b><span>La más usada en el sudeste asiático, con buenos precios.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://hostelworld.tpx.gr/DPbU5Sr3" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#fff3d6;color:#a56500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><path d="M4 21h16"/><path d="M8 21v-4h3v4M13 21v-4h3v4"/><path d="M8 12h8"/></svg></div><div><b>Hostels con Hostelworld</b><span>Para viajar con poco presupuesto y conocer gente.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://saily.tpx.gr/g0IrBWQK" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e6edff;color:#2f5fd0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><rect x="10" y="11" width="5" height="6" rx="1"/></svg></div><div><b>eSIM Saily</b><span>Internet desde que aterrizás, sin chip ni roaming.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://klook.tpx.gr/3XssKzOq" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#ffeedd;color:#c25e00"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V10l6-5 6 5v10"/><path d="M10 20v-5h4v5"/></svg></div><div><b>Excursiones con Klook</b><span>Islas, templos y tours en Tailandia.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://kiwitaxi.tpx.gr/YUPs6ZIo" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e5f4ea;color:#1f7a45"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 16V12l2-5h12l2 5v4z"/><circle cx="8" cy="17" r="1.8"/><circle cx="16" cy="17" r="1.8"/></svg></div><div><b>Traslados Kiwitaxi</b><span>Del aeropuerto al hotel con precio cerrado.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://12go.tpx.gr/Rlh1bIHg" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#efe8ff;color:#5b3cc4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/><path d="M8 17l-2 4M16 17l2 4"/></svg></div><div><b>Buses, trenes y ferris con 12Go</b><span>Para moverte entre ciudades e islas de Tailandia.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://localrent.tpx.gr/r6a53PFI" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e3f6f6;color:#11787a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="5.5" cy="16.5" r="3"/><circle cx="18.5" cy="16.5" r="3"/><path d="M5.5 16.5l4-6h5l4 6"/><path d="M14.5 10.5l-1.5-4h3"/></svg></div><div><b>Motos y autos con Localrent</b><span>Ideal para recorrer las islas a tu ritmo.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="europa" aria-labelledby="t-europa">
+        <h3>Tu viaje a Europa</h3>
+        <p class="sub">Moverte entre ciudades, conexión y traslados.</p>
+        <ul class="links">
+          <li><a class="lk" href="https://omio.tpx.gr/1gVOOYQK" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e6edff;color:#2f5fd0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="6" y="3" width="12" height="15" rx="3"/><path d="M6 11h12"/><circle cx="9.5" cy="14.5" r="1"/><circle cx="14.5" cy="14.5" r="1"/><path d="M9 18l-2 3M15 18l2 3"/></svg></div><div><b>Trenes y buses con Omio</b><span>Compará y comprá pasajes entre ciudades de Europa.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://saily.tpx.gr/g0IrBWQK" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e6edff;color:#2f5fd0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><rect x="10" y="11" width="5" height="6" rx="1"/></svg></div><div><b>eSIM Saily</b><span>Internet desde que aterrizás, sin chip ni roaming.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://kiwitaxi.tpx.gr/YUPs6ZIo" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e5f4ea;color:#1f7a45"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 16V12l2-5h12l2 5v4z"/><circle cx="8" cy="17" r="1.8"/><circle cx="16" cy="17" r="1.8"/></svg></div><div><b>Traslados Kiwitaxi</b><span>Del aeropuerto al hotel con precio cerrado.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://hostelworld.tpx.gr/DPbU5Sr3" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#fff3d6;color:#a56500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><path d="M4 21h16"/><path d="M8 21v-4h3v4M13 21v-4h3v4"/><path d="M8 12h8"/></svg></div><div><b>Hostels con Hostelworld</b><span>Para viajar con poco presupuesto y conocer gente.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="brasil" aria-labelledby="t-brasil">
+        <h3>Tu viaje a Brasil</h3>
+        <p class="sub">Lo básico para llegar y moverte. Pronto, más recomendaciones.</p>
+        <ul class="links">
+          <li><a class="lk" href="https://saily.tpx.gr/g0IrBWQK" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e6edff;color:#2f5fd0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><rect x="10" y="11" width="5" height="6" rx="1"/></svg></div><div><b>eSIM Saily</b><span>Internet desde que aterrizás, sin chip ni roaming.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://kiwitaxi.tpx.gr/YUPs6ZIo" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e5f4ea;color:#1f7a45"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 16V12l2-5h12l2 5v4z"/><circle cx="8" cy="17" r="1.8"/><circle cx="16" cy="17" r="1.8"/></svg></div><div><b>Traslados Kiwitaxi</b><span>Del aeropuerto al hotel con precio cerrado.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://hostelworld.tpx.gr/DPbU5Sr3" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#fff3d6;color:#a56500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><path d="M4 21h16"/><path d="M8 21v-4h3v4M13 21v-4h3v4"/><path d="M8 12h8"/></svg></div><div><b>Hostels con Hostelworld</b><span>Para viajar con poco presupuesto y conocer gente.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+        </ul>
+      </div>
+      <div class="panel" role="tabpanel" id="argentina" aria-labelledby="t-argentina">
+        <h3>Tu viaje a Argentina</h3>
+        <p class="sub">Lo básico para llegar y moverte. Pronto, más recomendaciones.</p>
+        <ul class="links">
+          <li><a class="lk" href="https://saily.tpx.gr/g0IrBWQK" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e6edff;color:#2f5fd0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><rect x="10" y="11" width="5" height="6" rx="1"/></svg></div><div><b>eSIM Saily</b><span>Internet desde que aterrizás, sin chip ni roaming.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://kiwitaxi.tpx.gr/YUPs6ZIo" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#e5f4ea;color:#1f7a45"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 16V12l2-5h12l2 5v4z"/><circle cx="8" cy="17" r="1.8"/><circle cx="16" cy="17" r="1.8"/></svg></div><div><b>Traslados Kiwitaxi</b><span>Del aeropuerto al hotel con precio cerrado.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+          <li><a class="lk" href="https://hostelworld.tpx.gr/DPbU5Sr3" target="_blank" rel="noopener sponsored"><div class="ic" style="background:#fff3d6;color:#a56500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><path d="M4 21h16"/><path d="M8 21v-4h3v4M13 21v-4h3v4"/><path d="M8 12h8"/></svg></div><div><b>Hostels con Hostelworld</b><span>Para viajar con poco presupuesto y conocer gente.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+        </ul>
+      </div>
       <p class="note">Algunos links son de afiliado: si comprás por acá, Tamara recibe una pequeña comisión y a vos no te cuesta nada extra.</p>
     </section>
 
@@ -132,6 +180,12 @@ footer{margin-top:32px;font-size:13px;color:var(--soft);display:flex;flex-wrap:w
 </div>
 <script>
 {
+const tabs=[...document.querySelectorAll('.tab')],panels=[...document.querySelectorAll('.panel')];
+document.documentElement.classList.add('js');
+const show=id=>{if(!panels.some(p=>p.id===id))id='asia';panels.forEach(p=>p.hidden=p.id!==id);tabs.forEach(t=>t.setAttribute('aria-selected',t.getAttribute('aria-controls')===id))};
+tabs.forEach(t=>t.addEventListener('click',e=>{e.preventDefault();const id=t.getAttribute('aria-controls');show(id);try{history.replaceState(null,'','#'+id)}catch(_){}}));
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+show(location.hash.slice(1));
 const btn=document.getElementById('copy');
 btn.addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText(document.getElementById('addr').textContent);btn.textContent='¡Copiado!'}
