@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roma en 3 días · Guía gratis de Tamara Azul</title>
+<meta name="description" content="Mi plan para Roma en 3 días, con lo que hay que reservar antes, qué cierra en Navidad y cómo moverte. Guía gratis de Tamara Azul.">
+<meta property="og:title" content="Roma en 3 días: guía gratis">
+<meta property="og:description" content="Mi plan día por día, qué reservar antes, qué cierra en Navidad y cómo moverte.">
+<meta property="og:image" content="https://tamaraazulc.github.io/roma/og-roma.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://tamaraazulc.github.io/roma/">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday travel, personal and practical: a friend's notebook for Rome
+   IDEA a printed day-by-day itinerary card, with stamps for what to book ahead
+   PICTURE the Colosseum at dusk, drawn in terracotta and sky, full-width band
+   COLOUR terracotta Roman ochre + site azul + white; night blue in dark
+   TYPE Instrument Serif for headings, Figtree for text (same as the main site)
+   LAYOUT one reading column (max 720px); hanging day numbers; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1433);--ink:light-dark(#0f1b45,#eef2ff);--soft:light-dark(#505b80,#a9b3d6);--azul:light-dark(#2f5fd0,#6f95ff);--deep:light-dark(#1d3f9e,#132559);--terra:light-dark(#c4532b,#ff8a5c);--ochre:light-dark(#f6e3c8,#2a2348);--card:light-dark(#ffffff,#111c45);--tint:light-dark(#f4f7ff,#0f1a40);--line:light-dark(#e1e7f6,#223170)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--azul)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(5vw,16px);font-weight:600}
+.top a{color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.hero{position:relative;height:clamp(220px,38vw,340px);overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.col{max-width:720px;margin:0 auto;padding:0 max(5vw,16px)}
+h1{font:400 clamp(40px,7vw,56px)/1.05 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin:28px 0 10px;text-wrap:balance}
+.lead{font-size:18px;margin:0 0 10px}
+.small{font-size:14px;color:var(--soft);margin:0}
+h2{font:400 34px/1.1 "Instrument Serif",Georgia,serif;margin:48px 0 8px}
+.alert{margin:28px 0 0;background:var(--ochre);border-radius:20px;padding:20px 22px}
+.alert h2{margin:0 0 8px;font-size:28px}
+.alert ul{margin:0;padding-left:20px}
+.alert li{margin:6px 0}
+.day{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 16px;margin-top:36px}
+.num{font:400 64px/0.9 "Instrument Serif",Georgia,serif;color:var(--terra)}
+.day h3{font:700 19px/1.3 Figtree,sans-serif;margin:6px 0 4px}
+.day p{margin:0 0 10px}
+.stops{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:10px}
+.stops li{border-left:3px solid var(--line);padding:2px 0 2px 14px}
+.stops b{display:block}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--terra);white-space:nowrap}
+.links{display:grid;gap:12px;list-style:none;padding:0;margin:14px 0 0}
+.lk{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px;padding:14px 16px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.lk:hover{border-color:var(--azul);transform:translateY(-2px)}
+.lk:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.lk b{display:block;font-size:17px;line-height:1.3}
+.lk span{display:block;color:var(--soft);font-size:14px;line-height:1.35}
+.go{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--tint);color:var(--azul);font-weight:700}
+.note{font-size:13px;color:var(--soft);margin:12px 2px 0}
+.box{margin:56px 0 0;background:var(--deep);color:#fff;border-radius:22px;padding:26px 24px}
+.box h2{margin:0 0 6px;color:#fff}
+.box p{color:#d8e0fb;margin:0 0 16px}
+form{display:flex;flex-wrap:wrap;gap:10px}
+input[type=email]{flex:1 1 220px;min-height:48px;border-radius:14px;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff;font:16px Figtree,sans-serif;padding:0 14px}
+input::placeholder{color:#c6d0f3}
+.btn{min-height:48px;padding:0 20px;border-radius:999px;border:0;background:var(--terra);color:#fff;font:700 16px Figtree,sans-serif;cursor:pointer}
+.btn[disabled]{opacity:.6}
+.hp{position:absolute;left:-9999px}
+#msg{flex-basis:100%;margin:4px 0 0;font-size:15px;color:#fff;min-height:1.5em}
+.legal{font-size:13px;color:#c6d0f3;margin:10px 0 0}
+footer{margin:40px 0 48px;font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 16px}
+@media(max-width:520px){.day{grid-template-columns:minmax(0,1fr)}.num{font-size:48px}}
+</style>
+</head>
+<body>
+<nav class="top"><a href="/">← Tamara Azul</a><a href="https://www.instagram.com/tamaraazulc/" target="_blank" rel="noopener">@tamaraazulc</a></nav>
+
+<div class="hero" aria-hidden="true">
+  <svg viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice">
+    <defs>
+      <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f5fd0"/><stop offset=".65" stop-color="#8fb0ff"/><stop offset="1" stop-color="#ffc79a"/></linearGradient>
+      <linearGradient id="st" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e5a46f"/><stop offset="1" stop-color="#c4532b"/></linearGradient>
+    </defs>
+    <rect width="1200" height="340" fill="url(#sk)"/>
+    <circle cx="930" cy="120" r="46" fill="#ffd9a8" opacity=".9"/>
+    <path d="M0 300 Q150 270 300 290 T620 285 T1200 280 V340 H0Z" fill="#8a3a22" opacity=".35"/>
+    <g transform="translate(330 70)">
+      <path d="M0 230 V60 Q270 0 540 60 V230Z" fill="url(#st)"/>
+      <path d="M380 230 V40 Q470 48 540 60 V230Z" fill="#a8441f"/>
+      <g id="arc"><rect x="0" y="0" width="34" height="46" rx="17" fill="#6b2a14"/></g>
+      <g fill="#6b2a14">
+        <g id="row1"></g>
+      </g>
+      <path d="M0 115 Q270 60 540 115" stroke="#f3c7a0" stroke-width="5" fill="none"/>
+      <path d="M0 175 Q270 125 540 175" stroke="#f3c7a0" stroke-width="5" fill="none"/>
+    </g>
+    <rect y="300" width="1200" height="40" fill="#5c2614" opacity=".55"/>
+  </svg>
+</div>
+
+<main class="col">
+  <h1>Roma en 3 días: mi plan</h1>
+  <p class="lead">Lo que reservo antes de llegar, cómo armo los días para caminar sin perder tiempo y lo que conviene saber si vas en Navidad.</p>
+  <p class="small">Escribo esta guía antes de llegar, el 23 de diciembre, y la voy actualizando con lo que vivo allá. Datos revisados el 21/12/2026 en los sitios oficiales.</p>
+
+  <section class="alert">
+    <h2>Si vas en Navidad y Año Nuevo</h2>
+    <ul>
+      <li><b>24/12:</b> misa del Papa a las 22 h en la Basílica de San Pedro.</li>
+      <li><b>25/12:</b> bendición Urbi et Orbi a las 12 h desde el balcón de San Pedro, gratis, en la plaza. Ese día cierran el Coliseo, el Panteón y los Museos Vaticanos.</li>
+      <li><b>26/12:</b> los Museos Vaticanos siguen cerrados.</li>
+      <li><b>27/12:</b> último domingo del mes: Museos Vaticanos gratis de 9 a 14 h (última entrada 12:30). Hay mucha fila.</li>
+      <li><b>1/1:</b> cierran el Coliseo, el Panteón y los Museos Vaticanos. El <b>3/1</b>, primer domingo, el Coliseo es gratis.</li>
+    </ul>
+  </section>
+
+  <h2>Antes de viajar</h2>
+  <p>Tres cosas que resuelvo antes de subirme al avión:</p>
+  <ul class="links">
+    <li><a class="lk" href="https://saily.tpx.gr/g0IrBWQK" target="_blank" rel="noopener sponsored"><div><b>eSIM con Saily</b><span>Internet desde que aterrizás para mapas, entradas digitales y pagos.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+    <li><a class="lk" href="https://kiwitaxi.tpx.gr/YUPs6ZIo" target="_blank" rel="noopener sponsored"><div><b>Traslado del aeropuerto con Kiwitaxi</b><span>Precio cerrado hasta la puerta del alojamiento. Conviene si llegás de noche o con valijas.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+    <li><a class="lk" href="https://hostelworld.tpx.gr/DPbU5Sr3" target="_blank" rel="noopener sponsored"><div><b>Alojamiento con Hostelworld</b><span>Hostels y cuartos privados. Para caminar todo, buscá cerca de Termini o Monti.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+  </ul>
+  <p class="note">Opción económica desde Fiumicino: el tren Leonardo Express llega a Termini en 32 minutos, sale cada 15 minutos y cuesta 14 €.</p>
+
+  <h2>Día por día</h2>
+
+  <article class="day">
+    <div class="num">1</div>
+    <div>
+      <h3>La Roma antigua</h3>
+      <p>El día más importante para reservar con tiempo.</p>
+      <ul class="stops">
+        <li><b>Coliseo, Foro Romano y Palatino</b>La entrada es con horario fijo, nominal (piden documento) y sale a la venta 30 días antes. En invierno abre de 8:30 a 16:30, con última entrada a las 15:30. Andá temprano: a la tarde oscurece rápido. <span class="tag">Reservar antes</span></li>
+        <li><b>Almuerzo en Monti</b>El barrio de al lado: callecitas, trattorias y menos turistas que en el centro.</li>
+        <li><b>Atardecer en el Giardino degli Aranci</b>En el Aventino, gratis, con vista a toda la ciudad. De ahí, el ojo de la cerradura de los Caballeros de Malta, a dos cuadras.</li>
+      </ul>
+      <ul class="links">
+        <li><a class="lk" href="https://colosseo.it/visita/orari-e-biglietti/" target="_blank" rel="noopener"><div><b>Entradas al Coliseo (sitio oficial)</b><span>Horarios, tipos de entrada y compra.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="num">2</div>
+    <div>
+      <h3>El centro a pie</h3>
+      <p>Todo queda a menos de 20 minutos caminando entre sí.</p>
+      <ul class="stops">
+        <li><b>Panteón</b>Abre todos los días de 9 a 19 h. Cuesta 7 € (de 18 a 25 años, 2 €; menores de 18, gratis).</li>
+        <li><b>Piazza Navona</b>Para sentarse un rato y mirar.</li>
+        <li><b>Fontana di Trevi</b>Desde febrero de 2026, acercarse al borde cuesta 2 € de 9 a 22 h (en la entrada, solo con tarjeta). Muy temprano o de noche se ve sin pagar y con menos gente.</li>
+        <li><b>Escalinata de Plaza de España</b>Y de ahí, bajando por Via del Corso.</li>
+        <li><b>Noche en Trastevere</b>El barrio para cenar: cruzás el río y estás.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="day">
+    <div class="num">3</div>
+    <div>
+      <h3>El Vaticano</h3>
+      <p>Medio día largo. Ojo con los cierres de Navidad de arriba.</p>
+      <ul class="stops">
+        <li><b>Museos Vaticanos y Capilla Sixtina</b>De lunes a sábado, de 8 a 20 h (última entrada 18 h). Reservá horario: sin entrada la fila es larguísima. <span class="tag">Reservar antes</span></li>
+        <li><b>Basílica de San Pedro</b>Entrada gratis, con control de seguridad. Subir a la cúpula se paga aparte.</li>
+        <li><b>Castillo Sant'Angelo y el puente</b>Para volver caminando al centro por la orilla del río.</li>
+      </ul>
+      <ul class="links">
+        <li><a class="lk" href="https://www.museivaticani.va/content/museivaticani/es.html" target="_blank" rel="noopener"><div><b>Entradas a los Museos Vaticanos (sitio oficial)</b><span>Días de cierre, horarios y compra.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+      </ul>
+    </div>
+  </article>
+
+  <h2>Si te quedás más días</h2>
+  <p>Florencia está a 1 h 30 en tren rápido y Nápoles a algo más de 1 h. Se pueden hacer en el día.</p>
+  <ul class="links">
+    <li><a class="lk" href="https://omio.tpx.gr/1gVOOYQK" target="_blank" rel="noopener sponsored"><div><b>Trenes y buses con Omio</b><span>Compará horarios y precios entre ciudades de Italia.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+  </ul>
+  <p class="note">Algunos links son de afiliado: si comprás por acá, Tamara recibe una pequeña comisión y a vos no te cuesta nada extra.</p>
+
+  <section class="box" id="mail">
+    <h2>¿Te mando la próxima?</h2>
+    <p>Cuando vuelva de Roma actualizo esta guía con lo que viví, y después vienen México, Argentina y Brasil. Dejame tu mail y te aviso cuando salga cada una.</p>
+    <form id="f" action="https://formsubmit.co/tamaraazul.contacto@gmail.com" method="POST">
+      <label class="hp">No completar <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+      <input type="hidden" name="_subject" value="Nueva suscripción: guía Roma">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="origen" value="guia-roma">
+      <input type="email" id="email" name="email" required placeholder="tu@mail.com" aria-label="Tu mail" autocomplete="email">
+      <button class="btn" id="send" type="submit">Quiero recibirla</button>
+      <p id="msg" role="status"></p>
+    </form>
+    <p class="legal">Solo uso tu mail para mandarte guías de viaje. Te podés dar de baja cuando quieras.</p>
+  </section>
+
+  <footer><a href="/">Más links de viaje</a><span>Tamara Azul · @tamaraazulc</span></footer>
+</main>
+
+<script>
+{
+const row=document.getElementById('row1'),arc=document.getElementById('arc');
+if(row&&arc){arc.remove();let h='';for(const y of [70,130,190])for(let i=0;i<9;i++){const x=24+i*58;h+=`<rect x="${x}" y="${y-(y===70?10:0)}" width="30" height="${y===190?40:42}" rx="15"/>`}row.innerHTML=h}
+const f=document.getElementById('f'),msg=document.getElementById('msg'),b=document.getElementById('send');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(!f.reportValidity())return;
+  b.disabled=true;msg.textContent='Enviando…';
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/tamaraazul.contacto@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
+    if(!r.ok)throw 0;
+    msg.textContent='¡Listo! Te escribo cuando salga la próxima guía.';f.reset();
+  }catch(_){msg.textContent='No se pudo enviar. Probá de nuevo en un rato.'}
+  b.disabled=false;
+});
+}
+</script>
+</body>
+</html>
