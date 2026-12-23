@@ -1,0 +1,29 @@
+{
+  "tailandia": {
+    "titulo": "Para tu viaje a Tailandia",
+    "links": [
+      ["Agoda", "Hoteles en Tailandia.", "https://agoda.tpx.gr/xzV51AY2"],
+      ["Hostelworld", "Hostels, para gastar menos y conocer gente.", "https://hostelworld.tpx.gr/LlVgsQbg"],
+      ["Airalo", "eSIM: internet desde que aterrizás.", "https://airalo.tpx.gr/e46Y3sJz"],
+      ["Klook", "Islas, templos y tours.", "https://klook.tpx.gr/3XssKzOq"]
+    ]
+  },
+  "tailandia-transporte": {
+    "titulo": "Para moverte por Tailandia",
+    "links": [
+      ["12Go", "Buses, trenes y ferris entre ciudades e islas.", "https://12go.tpx.gr/Rlh1bIHg"],
+      ["Kiwitaxi", "Traslado del aeropuerto al hotel, precio cerrado.", "https://kiwitaxi.tpx.gr/YUPs6ZIo"],
+      ["Agoda", "Hoteles en Tailandia.", "https://agoda.tpx.gr/xzV51AY2"],
+      ["Airalo", "eSIM: internet desde que aterrizás.", "https://airalo.tpx.gr/e46Y3sJz"]
+    ]
+  },
+  "rio": {
+    "titulo": "Para tu viaje a Río",
+    "links": [
+      ["Excursiones con ViajHer", "La agencia que cofundé. Escribinos por WhatsApp y te ayudamos.", "https://wa.me/5492901408480?text=Hola%21%20Vengo%20del%20blog%20de%20Tamara%20Azul%20y%20quiero%20info%20sobre%20excursiones%20en%20R%C3%ADo%20de%20Janeiro."],
+      ["Agoda", "Hoteles y departamentos en Río.", "https://agoda.tpx.gr/v9bbyUGQ"],
+      ["Hostelworld", "Hostels, para gastar menos y conocer gente.", "https://hostelworld.tpx.gr/N9ILm30p"],
+      ["Airalo", "eSIM para Brasil: internet desde que aterrizás.", "https://airalo.tpx.gr/05pgPDRj"]
+    ]
+  }
+}
