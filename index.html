@@ -67,6 +67,15 @@ h4{display:flex;align-items:center;gap:8px;font:700 13px/1.2 Figtree,sans-serif;
 .feat b{grid-area:n;font:400 26px/1.15 "Instrument Serif",Georgia,serif}
 .feat span:not(.go):not(.feat-k){grid-area:d;font-size:14px;color:#d8e0fb}
 .feat .go{grid-area:g;background:rgba(255,255,255,.15);color:#fff}
+.vh{border:1.5px solid var(--line);border-radius:16px;background:var(--card);padding:14px}
+.vh-t{margin:0 0 12px;font-size:14px;color:var(--soft);line-height:1.4}
+.vh-t b{display:block;font-size:16px;color:var(--ink)}
+.vh-wa{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:999px;background:#1f8f4e;color:#fff;font-weight:700;text-decoration:none}
+.vh-wa svg{width:20px;height:20px}
+.vh-wa:focus-visible,.vh-web:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.vh-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.vh-wa.sm{min-height:44px;font-size:15px}
+.vh-web{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:600;color:var(--azul);text-decoration:none}
 .tfig{margin:0 0 18px;width:min(170px,45%);border-radius:16px;overflow:hidden}
 .tfig img{width:100%;height:auto}
 h1{font:400 clamp(42px,8vw,58px)/1 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin:0 0 4px}
@@ -191,10 +200,12 @@ footer{margin-top:32px;font-size:13px;color:var(--soft);display:flex;flex-wrap:w
           </ul>
         </div>
         <div class="grp g-do">
-          <h4><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V5H3z"/><path d="M14 5v11" stroke-dasharray="2 2"/></svg></span>Excursiones y entradas</h4>
-          <ul class="rows">
-            <li><a class="row" href="https://getyourguide.tpx.gr/3Xmto9zI" target="_blank" rel="noopener sponsored"><b>GetYourGuide</b><span>Cristo Redentor, Pan de Azúcar y paseos por Río.</span><span class="go" aria-hidden="true">→</span></a></li>
-          </ul>
+          <h4><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V5H3z"/><path d="M14 5v11" stroke-dasharray="2 2"/></svg></span>Excursiones</h4>
+          <div class="vh">
+            <p class="vh-t"><b>Excursiones con ViajHer</b>La agencia de turismo que cofundó Tamara. Te arman la excursión y te responden por WhatsApp.</p>
+            <a class="vh-wa" href="https://wa.me/5492901408480?text=Hola%21%20Vengo%20de%20la%20web%20de%20Tamara%20Azul%20y%20quiero%20info%20sobre%20excursiones%20en%20R%C3%ADo%20de%20Janeiro." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg>Escribir por WhatsApp</a>
+            <a class="vh-web" href="https://www.viajher.com/rio-de-janeiro" target="_blank" rel="noopener">Ver excursiones en Río de Janeiro →</a>
+          </div>
         </div>
         <div class="grp g-move">
           <h4><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 16V12l2-5h12l2 5v4z"/><circle cx="8" cy="17" r="1.8"/><circle cx="16" cy="17" r="1.8"/></svg></span>Cómo moverte</h4>
@@ -221,10 +232,18 @@ footer{margin-top:32px;font-size:13px;color:var(--soft);display:flex;flex-wrap:w
           </ul>
         </div>
         <div class="grp g-do">
-          <h4><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V5H3z"/><path d="M14 5v11" stroke-dasharray="2 2"/></svg></span>Excursiones y entradas</h4>
-          <ul class="rows">
-            <li><a class="row" href="https://getyourguide.tpx.gr/nidEmH7j" target="_blank" rel="noopener sponsored"><b>GetYourGuide</b><span>Tango, barrios y paseos por Buenos Aires.</span><span class="go" aria-hidden="true">→</span></a></li>
-          </ul>
+          <h4><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V5H3z"/><path d="M14 5v11" stroke-dasharray="2 2"/></svg></span>Excursiones</h4>
+          <div class="vh">
+            <p class="vh-t"><b>Excursiones con ViajHer</b>La agencia de turismo que cofundó Tamara. Te arman la excursión y te responden por WhatsApp.</p>
+            <ul class="vh-list">
+              <li><a class="vh-wa sm" href="https://wa.me/5491150953376?text=Hola%21%20Vengo%20de%20la%20web%20de%20Tamara%20Azul%20y%20quiero%20info%20sobre%20excursiones%20en%20Ushuaia." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg>Ushuaia</a></li>
+              <li><a class="vh-wa sm" href="https://wa.me/5491150953376?text=Hola%21%20Vengo%20de%20la%20web%20de%20Tamara%20Azul%20y%20quiero%20info%20sobre%20excursiones%20en%20El%20Calafate." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg>El Calafate</a></li>
+              <li><a class="vh-wa sm" href="https://wa.me/5492901583869?text=Hola%21%20Vengo%20de%20la%20web%20de%20Tamara%20Azul%20y%20quiero%20info%20sobre%20excursiones%20en%20Bariloche." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg>Bariloche</a></li>
+              <li><a class="vh-wa sm" href="https://wa.me/5492901583869?text=Hola%21%20Vengo%20de%20la%20web%20de%20Tamara%20Azul%20y%20quiero%20info%20sobre%20excursiones%20en%20Buenos%20Aires." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg>Buenos Aires</a></li>
+              <li><a class="vh-wa sm" href="https://wa.me/5491150953376?text=Hola%21%20Vengo%20de%20la%20web%20de%20Tamara%20Azul%20y%20quiero%20info%20sobre%20excursiones%20en%20Ant%C3%A1rtida." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg>Antártida</a></li>
+            </ul>
+            <a class="vh-web" href="https://www.viajher.com/" target="_blank" rel="noopener">Ver todas las excursiones en viajher.com →</a>
+          </div>
         </div>
         <div class="grp g-move">
           <h4><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 16V12l2-5h12l2 5v4z"/><circle cx="8" cy="17" r="1.8"/><circle cx="16" cy="17" r="1.8"/></svg></span>Cómo moverte</h4>
