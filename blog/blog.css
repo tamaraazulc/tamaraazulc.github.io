@@ -1,0 +1,64 @@
+/* Mismos colores y tipografías que la portada (index.html). */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1433);--ink:light-dark(#0f1b45,#eef2ff);--soft:light-dark(#505b80,#a9b3d6);--azul:light-dark(#2f5fd0,#8fabff);--deep:light-dark(#1d3f9e,#132559);--sun:light-dark(#b85500,#ff9a3c);--tint:light-dark(#f4f7ff,#111c45);--line:light-dark(#e1e7f6,#223170);--lado:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--azul)}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0}
+.top,.pie{max-width:1120px;margin:0 auto;padding:10px var(--lado);display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
+.top{justify-content:space-between}
+.top a{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:500}
+.top .marca{font:400 26px/1 "Instrument Serif",Georgia,serif}
+.top nav{display:flex;gap:20px}
+main{max-width:1120px;margin:0 auto;padding:0 var(--lado)}
+.destino{color:var(--sun);font-size:14px;font-weight:600;margin:0}
+.intro{padding:28px 0 26px}
+.intro h1{font-size:clamp(52px,10vw,84px)}
+.intro p{font-size:19px;color:var(--soft);margin:8px 0 0}
+.principal{display:grid;border-radius:28px;overflow:hidden;background:var(--deep);color:#fff;text-decoration:none}
+.principal img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 60%}
+.principal>div{padding:26px 24px 30px}
+.principal .destino{color:#ffb56b}
+.principal h2{font-size:clamp(34px,6vw,52px);margin:6px 0 10px}
+.principal p{margin:0 0 16px;color:#d8e0fb}
+.leer{font-weight:700}
+.mas{margin-top:56px}
+.mas>h2{font-size:34px;margin-bottom:18px}
+.grilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 16px}
+@media(max-width:759px){.nota+.mas .tarjeta:nth-child(3){display:none}}
+.tarjeta{color:var(--ink);text-decoration:none;display:block}
+.tarjeta img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;margin-bottom:12px}
+.tarjeta h3{font-size:23px;margin-top:2px}
+.tarjeta:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.guia{display:grid;gap:2px;margin-top:56px;padding:24px;border-radius:24px;background:var(--tint);color:var(--ink);text-decoration:none}
+.guia b{font:400 32px/1.1 "Instrument Serif",Georgia,serif}
+.nota{padding-top:28px}
+.cab{max-width:680px;margin:0 auto 26px}
+.cab h1{font-size:clamp(40px,8vw,60px);line-height:1.04;margin:6px 0 14px}
+.bajada{font-size:20px;line-height:1.45;color:var(--soft);margin:0 0 14px}
+.meta{font-size:14px;color:var(--soft);margin:0}
+.video,.retrato{width:min(280px,74%);margin:0 auto 32px;border-radius:24px;overflow:hidden}
+.video{display:block;position:relative}
+.video img{width:100%}
+.video span{position:absolute;inset:auto 12px 12px;padding:10px;border-radius:999px;background:#fff;color:#0f1b45;font-weight:700;font-size:15px;text-align:center}
+.texto{max-width:680px;margin:0 auto}
+.texto>p{margin:0 0 18px}
+.texto>h2{font-size:32px;margin:38px 0 10px}
+.texto>ul{padding-left:20px;margin:0 0 18px}
+.texto>ul li{margin:7px 0}
+.caja{margin-top:44px;padding:24px;border-radius:24px;background:var(--tint)}
+.caja h2{font-size:28px;margin-bottom:8px}
+.caja ul{list-style:none;margin:0;padding:0}
+.caja li+li{border-top:1px solid var(--line)}
+.caja a{display:block;padding:12px 0;text-decoration:none;color:var(--ink);line-height:1.4}
+.caja a span{display:block;font-size:15px;color:var(--soft)}
+.caja a:hover b{color:var(--azul)}
+.caja p{font-size:14px;line-height:1.5;color:var(--soft);margin:12px 0 0}
+.pie{margin-top:64px;padding-bottom:32px;font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+.pie a{color:var(--soft);display:inline-flex;align-items:center;min-height:44px}
+@media(min-width:760px){
+.principal{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
+.principal>div{padding:40px}
+.grilla{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px}
+}
