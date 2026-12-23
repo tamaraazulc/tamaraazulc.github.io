@@ -41,22 +41,23 @@ img{max-width:100%;display:block}
 .head{margin-top:28px}
 .tabs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;padding:8px 16px 22px;margin:2px -16px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .tabs::-webkit-scrollbar{display:none}
-.tab{position:relative;flex:none;scroll-snap-align:start;width:138px;min-height:108px;padding:12px 14px;border-radius:20px;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;box-shadow:0 10px 22px -16px rgba(15,27,69,.7);transform:scale(.95);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
-.tab::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 3px transparent;transition:box-shadow .3s}
-.tab.d-europa{background:linear-gradient(150deg,#3a6be0,#1d3f9e)}
-.tab.d-brasil{background:linear-gradient(150deg,#1f9257,#0b5e3a)}
-.tab.d-argentina{background:linear-gradient(150deg,#1f87a8,#0b4f6e)}
-.tab.d-asia{background:linear-gradient(150deg,#d9560f,#9a3412)}
-.di{position:absolute;top:12px;left:13px;width:30px;height:30px;opacity:.9}
-.dn{font:400 25px/1.05 "Instrument Serif",Georgia,serif}
-.dk{font-size:13px;font-weight:600;opacity:.92;margin-top:2px}
-.ck{position:absolute;top:10px;right:10px;width:24px;height:24px;border-radius:50%;background:#fff;color:#0f1b45;font-size:13px;font-weight:800;display:grid;place-items:center;transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
-.tab[aria-selected=true]{transform:scale(1);box-shadow:0 16px 28px -14px rgba(15,27,69,.8)}
-.tab[aria-selected=true]::after{box-shadow:inset 0 0 0 3px var(--sun)}
+.tab{position:relative;flex:none;scroll-snap-align:start;width:126px;min-height:100px;padding:12px 14px;border-radius:18px;background:var(--tint);border:1.5px solid var(--line);color:var(--ink);text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .35s cubic-bezier(.2,.8,.2,1),background-color .35s,border-color .35s,box-shadow .35s,color .35s}
+.di{position:absolute;top:12px;left:13px;width:26px;height:26px;color:var(--azul);transition:color .35s}
+.dn{font:400 24px/1.05 "Instrument Serif",Georgia,serif}
+.dk{font-size:12.5px;font-weight:600;color:var(--soft);margin-top:3px;transition:color .35s}
+.ck{position:absolute;top:11px;right:11px;width:22px;height:22px;border-radius:50%;background:var(--sun);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.tab[aria-selected=true]{background:var(--deep);border-color:var(--deep);color:#fff;box-shadow:0 14px 26px -18px rgba(29,63,158,.9)}
+.tab[aria-selected=true] .di{color:#ffd2a6}
+.tab[aria-selected=true] .dk{color:#d8e0fb}
 .tab[aria-selected=true] .ck{transform:scale(1)}
-.tab:hover{transform:scale(1)}
-.tab:active{transform:scale(.93)}
+.tab:hover{border-color:var(--azul)}
+.tab:active{transform:scale(.96)}
 .tab:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.code{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-top:8px;padding:10px 10px 10px 14px;border-radius:14px;background:light-dark(#fff4e8,#2a1d12);border:1.5px dashed light-dark(#f3c493,#7a4a1c)}
+.code p{margin:0;font-size:14px;line-height:1.35}
+.code b{letter-spacing:.04em}
+.cp{min-height:40px;padding:0 14px;border-radius:999px;border:0;background:var(--sun);color:#1a1205;font:700 14px Figtree,sans-serif;cursor:pointer}
+.cp:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
 .next{display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;margin-top:22px;border-radius:999px;border:1.5px dashed var(--line);color:var(--soft);text-decoration:none;font-size:15px}
 .next b{color:var(--ink)}
 .next:hover{border-color:var(--azul)}
@@ -73,8 +74,8 @@ html{scroll-behavior:smooth}
 .motion .bio{animation-delay:.08s}.motion .soc{animation-delay:.16s}
 @keyframes kb{from{transform:scale(1.08)}to{transform:none}}
 @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@media(min-width:900px){.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin:2px 0 4px;padding:8px 0 22px}.tab{width:auto;min-height:112px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tab,.ck,.row,.vh-wa,.feat,.sc,.row .go{transition:none}.tab,.tab:active,.row:active{transform:none}}
+@media(min-width:900px){.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin:2px 0 4px;padding:8px 0 22px}.tab{width:auto;min-height:104px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tab,.ck,.di,.dk,.row,.vh-wa,.feat,.sc,.row .go{transition:none}.tab,.tab:active,.row:active{transform:none}}
 .panel+.panel{margin-top:32px}
 .js .panel+.panel{margin-top:0}
 .js .panel[hidden]{display:none}
@@ -196,6 +197,7 @@ footer{margin-top:32px;font-size:13px;color:var(--soft);display:flex;flex-wrap:w
             <li><a class="row" href="https://airalo.tpx.gr/idJS18RB" target="_blank" rel="noopener sponsored"><b>Airalo</b><span>eSIM para Italia: internet desde que aterrizás.</span><span class="go" aria-hidden="true">→</span></a></li>
             <li><a class="row" href="https://saily.tpx.gr/WJOxJuZR" target="_blank" rel="noopener sponsored"><b>Saily</b><span>eSIM para toda Europa, otra opción para comparar.</span><span class="go" aria-hidden="true">→</span></a></li>
           </ul>
+          <div class="code"><p>Saily: con mi código <b>TAMARAAZUL</b> ganás US$5.</p><button class="cp" type="button" data-code="TAMARAAZUL">Copiar código</button></div>
         </div>
         <div class="grp g-do rv">
           <h4><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V5H3z"/><path d="M14 5v11" stroke-dasharray="2 2"/></svg></span>Excursiones y entradas</h4>
@@ -230,6 +232,7 @@ footer{margin-top:32px;font-size:13px;color:var(--soft);display:flex;flex-wrap:w
             <li><a class="row" href="https://airalo.tpx.gr/05pgPDRj" target="_blank" rel="noopener sponsored"><b>Airalo</b><span>eSIM para Brasil: internet desde que aterrizás.</span><span class="go" aria-hidden="true">→</span></a></li>
             <li><a class="row" href="https://saily.tpx.gr/9DqyQiGf" target="_blank" rel="noopener sponsored"><b>Saily</b><span>Otra eSIM para Brasil, para comparar planes.</span><span class="go" aria-hidden="true">→</span></a></li>
           </ul>
+          <div class="code"><p>Saily: con mi código <b>TAMARAAZUL</b> ganás US$5.</p><button class="cp" type="button" data-code="TAMARAAZUL">Copiar código</button></div>
         </div>
         <div class="grp g-do rv">
           <h4><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V5H3z"/><path d="M14 5v11" stroke-dasharray="2 2"/></svg></span>Excursiones</h4>
@@ -263,6 +266,7 @@ footer{margin-top:32px;font-size:13px;color:var(--soft);display:flex;flex-wrap:w
             <li><a class="row" href="https://airalo.tpx.gr/KWHm6fBJ" target="_blank" rel="noopener sponsored"><b>Airalo</b><span>eSIM para Argentina: internet desde que aterrizás.</span><span class="go" aria-hidden="true">→</span></a></li>
             <li><a class="row" href="https://saily.tpx.gr/Q1oAD7Tl" target="_blank" rel="noopener sponsored"><b>Saily</b><span>Otra eSIM para Argentina, para comparar planes.</span><span class="go" aria-hidden="true">→</span></a></li>
           </ul>
+          <div class="code"><p>Saily: con mi código <b>TAMARAAZUL</b> ganás US$5.</p><button class="cp" type="button" data-code="TAMARAAZUL">Copiar código</button></div>
         </div>
         <div class="grp g-do rv">
           <h4><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V5H3z"/><path d="M14 5v11" stroke-dasharray="2 2"/></svg></span>Excursiones</h4>
@@ -303,6 +307,7 @@ footer{margin-top:32px;font-size:13px;color:var(--soft);display:flex;flex-wrap:w
             <li><a class="row" href="https://airalo.tpx.gr/e46Y3sJz" target="_blank" rel="noopener sponsored"><b>Airalo</b><span>eSIM para Tailandia: internet desde que aterrizás.</span><span class="go" aria-hidden="true">→</span></a></li>
             <li><a class="row" href="https://saily.tpx.gr/g0IrBWQK" target="_blank" rel="noopener sponsored"><b>Saily</b><span>Otra eSIM para Tailandia, para comparar planes.</span><span class="go" aria-hidden="true">→</span></a></li>
           </ul>
+          <div class="code"><p>Saily: con mi código <b>TAMARAAZUL</b> ganás US$5.</p><button class="cp" type="button" data-code="TAMARAAZUL">Copiar código</button></div>
         </div>
         <div class="grp g-do rv">
           <h4><span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V5H3z"/><path d="M14 5v11" stroke-dasharray="2 2"/></svg></span>Excursiones y entradas</h4>
@@ -361,6 +366,7 @@ show(location.hash.slice(1));
 /* pista: la fila de destinos se asoma una vez para mostrar que se desliza */
 const row=document.querySelector('.tabs');
 if(motion&&row.scrollWidth>row.clientWidth+8){const hint=new IntersectionObserver(es=>{if(es[0].isIntersecting){hint.disconnect();setTimeout(()=>{if(row.scrollLeft<4){row.scrollTo({left:70,behavior:'smooth'});setTimeout(()=>row.scrollTo({left:0,behavior:'smooth'}),650)}},500)}},{threshold:.9});hint.observe(row)}
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.code);b.textContent='¡Copiado!'}catch(e){b.textContent=b.dataset.code}setTimeout(()=>{b.textContent=t},2000)}));
 const btn=document.getElementById('copy');
 btn.addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText(document.getElementById('addr').textContent);btn.textContent='¡Copiado!'}

@@ -71,6 +71,11 @@ input::placeholder{color:#c6d0f3}
 .legal{font-size:13px;color:#c6d0f3;margin:10px 0 0}
 footer{margin:40px 0 48px;font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:6px 16px}
 @media(max-width:520px){.day{grid-template-columns:minmax(0,1fr)}.num{font-size:48px}}
+.code{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-top:-4px;padding:10px 10px 10px 16px;border-radius:16px;background:light-dark(#fff4e8,#2a1d12);border:1.5px dashed light-dark(#f3c493,#7a4a1c)}
+.code p{margin:0;font-size:15px;line-height:1.35}
+.code b{letter-spacing:.04em}
+.cp{min-height:44px;padding:0 16px;border-radius:999px;border:0;background:var(--terra);color:#fff;font:700 14px Figtree,sans-serif;cursor:pointer}
+.cp:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -119,6 +124,7 @@ footer{margin:40px 0 48px;font-size:14px;color:var(--soft);display:flex;flex-wra
   <p>Lo que resuelvo antes de subirme al avión:</p>
   <ul class="links">
     <li><a class="lk" href="https://saily.tpx.gr/WJOxJuZR" target="_blank" rel="noopener sponsored"><div><b>eSIM para Europa con Saily</b><span>Internet desde que aterrizás para mapas, entradas digitales y pagos.</span></div><div class="go" aria-hidden="true">→</div></a></li>
+    <li class="code"><p>Saily: con mi código <b>TAMARAAZUL</b> ganás US$5.</p><button class="cp" type="button" data-code="TAMARAAZUL">Copiar código</button></li>
     <li><a class="lk" href="https://airalo.tpx.gr/idJS18RB" target="_blank" rel="noopener sponsored"><div><b>eSIM para Italia con Airalo</b><span>Otra opción de eSIM para comparar precios y planes.</span></div><div class="go" aria-hidden="true">→</div></a></li>
     <li><a class="lk" href="https://kiwitaxi.tpx.gr/Z8WlYUhW" target="_blank" rel="noopener sponsored"><div><b>Traslado del aeropuerto con Kiwitaxi</b><span>Precio cerrado hasta la puerta del alojamiento. Conviene si llegás de noche o con valijas.</span></div><div class="go" aria-hidden="true">→</div></a></li>
     <li><a class="lk" href="https://agoda.tpx.gr/2qia4Bk9" target="_blank" rel="noopener sponsored"><div><b>Hoteles en Italia con Agoda</b><span>Hoteles y departamentos. Para caminar todo, buscá cerca de Termini, Monti o el centro histórico.</span></div><div class="go" aria-hidden="true">→</div></a></li>
@@ -204,6 +210,7 @@ footer{margin:40px 0 48px;font-size:14px;color:var(--soft);display:flex;flex-wra
 
 <script>
 {
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.code);b.textContent='¡Copiado!'}catch(e){b.textContent=b.dataset.code}setTimeout(()=>{b.textContent=t},2000)}));
 const row=document.getElementById('row1'),arc=document.getElementById('arc');
 if(row&&arc){arc.remove();let h='';for(const y of [70,130,190])for(let i=0;i<9;i++){const x=24+i*58;h+=`<rect x="${x}" y="${y-(y===70?10:0)}" width="30" height="${y===190?40:42}" rx="15"/>`}row.innerHTML=h}
 const f=document.getElementById('f'),msg=document.getElementById('msg'),b=document.getElementById('send');
