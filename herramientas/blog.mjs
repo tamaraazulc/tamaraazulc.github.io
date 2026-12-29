@@ -99,7 +99,9 @@ ${cajaLinks(GRUPOS[a.links])}
   }));
 }
 
-const [primero, ...resto] = articulos;
+// La tarjeta grande necesita una foto en buena calidad: usa el artículo más nuevo que tenga foto_grande.
+const primero = articulos.find((a) => a.foto_grande) ?? articulos[0];
+const resto = articulos.filter((a) => a !== primero);
 escribir("blog/index.html", pagina({
   titulo: "Blog de viajes de Tamara Azul", descripcion: "Lo que viví, lo que gasté y lo que haría distinto. Viajes y vida en Río, contados por Tamara Azul.", ruta: "/blog/", imagen: "/og.jpg",
   contenido: `<section class="intro"><h1>El blog</h1><p>Lo que viví, lo que gasté y lo que haría distinto.</p></section>
